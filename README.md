@@ -1,12 +1,14 @@
-# FileFlow · Y labs
+# TrashEater · Y labs
 
-**Windows 파일 정리 도구**　 /　 C# · WinForms · GDI+　 /　 0.8.1　 /　 2026.12.16
+**Windows 파일 정리 도구**　 /　 C# · WinForms · GDI+　 /　 0.8.3　 /　 2026.12.16
 
 다운로드 폴더에 쌓인 파일을 어디부터 정리할지 찾고, 이동한 파일을 다시 제자리로 돌려놓는 데스크톱 앱.
 
-![파일을 빨아들이는 캐릭터와 파일 정리 미리보기](images/FileFlow.png)
+![파일을 빨아들이는 캐릭터와 파일 정리 미리보기](images/TrashEater-action.png)
 
-> 예시 파일로 재현한 작업 모션. [대기 화면](images/scene.png) · [초기 버전 작업 모션](images/motion.gif) · [공개 소스](src)
+> 예시 파일로 재현한 작업 모션. [대기 화면](images/TrashEater.png) · [초기 버전 작업 모션](images/motion.gif) · [공개 소스](src)
+
+기존 FileFlow의 새 이름은 TrashEater입니다. 복구 호환성을 위해 작업 폴더와 기록에는 FileFlow 이름이 남습니다.
 
 ## 내 PC에서 시작한 질문
 
@@ -69,4 +71,3 @@ flowchart TD
 - 테스트 폴더에서 잠긴 파일, 미리보기 이후 바뀐 파일, 복구 위치에 같은 이름이 생긴 경우를 확인했다.
 - 45개 파일 목록의 마지막 행 접근과 영구 삭제 취소, 기록에 없는 파일 보호를 테스트했다.
 - 복구할 원본 경로가 이미 사용 중이면 충돌을 해결한 뒤 다시 시도해야 한다. 영구 삭제 이후에는 앱에서 복구할 수 없다.
-
